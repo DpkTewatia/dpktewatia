@@ -69,11 +69,11 @@ From nearly four years as a DevOps Engineer at MCN Solutions:
 I write and share what I learn on [C# Corner](https://www.c-sharpcorner.com/members/deepak-tewatia?utm_source=github&utm_medium=profile_readme&utm_campaign=github_profile&utm_content=writing). The latest, updated daily:
 
 <!-- CSC-ARTICLES:START -->
+- [How to Choose an ERP System That Fits Your Business](https://www.c-sharpcorner.com/article/how-to-choose-an-erp-system-that-fits-your-business?utm_source=github&utm_medium=profile_readme&utm_campaign=github_profile&utm_content=writing)
 - [How to Fix a 403 Forbidden Error on Any Site or API](https://www.c-sharpcorner.com/article/how-to-fix-a-403-forbidden-error-on-any-site-or-api?utm_source=github&utm_medium=profile_readme&utm_campaign=github_profile&utm_content=writing)
 - [How to Measure and Improve Your AI Search Visibility](https://www.c-sharpcorner.com/article/how-to-measure-and-improve-your-ai-search-visibility?utm_source=github&utm_medium=profile_readme&utm_campaign=github_profile&utm_content=writing)
 - [The Software Development Life Cycle (SDLC) in Practice](https://www.c-sharpcorner.com/article/the-software-development-life-cycle-sdlc-in-practice?utm_source=github&utm_medium=profile_readme&utm_campaign=github_profile&utm_content=writing)
 - [HTTP Error 500: How to Find and Fix the Real Cause](https://www.c-sharpcorner.com/article/http-error-500-how-to-find-and-fix-the-real-cause?utm_source=github&utm_medium=profile_readme&utm_campaign=github_profile&utm_content=writing)
-- [How to Open an SWF File Now That Flash Is Gone](https://www.c-sharpcorner.com/article/how-to-open-an-swf-file-now-that-flash-is-gone?utm_source=github&utm_medium=profile_readme&utm_campaign=github_profile&utm_content=writing)
 <!-- CSC-ARTICLES:END -->
 
 ## 🧭 Career
