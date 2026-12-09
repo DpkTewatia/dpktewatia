@@ -69,11 +69,11 @@ From nearly four years as a DevOps Engineer at MCN Solutions:
 I write and share what I learn on [C# Corner](https://www.c-sharpcorner.com/members/deepak-tewatia?utm_source=github&utm_medium=profile_readme&utm_campaign=github_profile&utm_content=writing). The latest, updated daily:
 
 <!-- CSC-ARTICLES:START -->
+- [Microsoft 365 Business Standard: What You Get for $14 a Month](https://www.c-sharpcorner.com/article/microsoft-365-business-standard-what-you-get-for-14-a-month?utm_source=github&utm_medium=profile_readme&utm_campaign=github_profile&utm_content=writing)
 - [What Is a Macro? How to Record and Write One in Excel](https://www.c-sharpcorner.com/article/what-is-a-macro-how-to-record-and-write-one-in-excel?utm_source=github&utm_medium=profile_readme&utm_campaign=github_profile&utm_content=writing)
 - [The Work Breakdown Structure (WBS), Built Step by Step](https://www.c-sharpcorner.com/article/the-work-breakdown-structure-wbs-built-step-by-step?utm_source=github&utm_medium=profile_readme&utm_campaign=github_profile&utm_content=writing)
 - [How to Choose CRM Software Your Team Will Actually Use](https://www.c-sharpcorner.com/article/how-to-choose-crm-software-your-team-will-actually-use?utm_source=github&utm_medium=profile_readme&utm_campaign=github_profile&utm_content=writing)
 - [How to Set Up an SFTP or FTP Server on Linux and Windows](https://www.c-sharpcorner.com/article/how-to-set-up-an-sftp-or-ftp-server-on-linux-and-windows?utm_source=github&utm_medium=profile_readme&utm_campaign=github_profile&utm_content=writing)
-- [How to Choose an ERP System That Fits Your Business](https://www.c-sharpcorner.com/article/how-to-choose-an-erp-system-that-fits-your-business?utm_source=github&utm_medium=profile_readme&utm_campaign=github_profile&utm_content=writing)
 <!-- CSC-ARTICLES:END -->
 
 ## 🧭 Career
