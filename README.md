@@ -69,11 +69,11 @@ From nearly four years as a DevOps Engineer at MCN Solutions:
 I write and share what I learn on [C# Corner](https://www.c-sharpcorner.com/members/deepak-tewatia?utm_source=github&utm_medium=profile_readme&utm_campaign=github_profile&utm_content=writing). The latest, updated daily:
 
 <!-- CSC-ARTICLES:START -->
+- [Landing Page Design: What Makes Visitors Convert](https://www.c-sharpcorner.com/article/landing-page-design-what-makes-visitors-convert?utm_source=github&utm_medium=profile_readme&utm_campaign=github_profile&utm_content=writing)
 - [Inside RLHF, the Training Method Behind Chat Assistants](https://www.c-sharpcorner.com/article/inside-rlhf-the-training-method-behind-chat-assistants?utm_source=github&utm_medium=profile_readme&utm_campaign=github_profile&utm_content=writing)
 - [Design Thinking: A Practical Guide for Software Teams](https://www.c-sharpcorner.com/article/design-thinking-a-practical-guide-for-software-teams?utm_source=github&utm_medium=profile_readme&utm_campaign=github_profile&utm_content=writing)
 - [Microsoft 365 Business Standard: What You Get for $14 a Month](https://www.c-sharpcorner.com/article/microsoft-365-business-standard-what-you-get-for-14-a-month?utm_source=github&utm_medium=profile_readme&utm_campaign=github_profile&utm_content=writing)
 - [What Is a Macro? How to Record and Write One in Excel](https://www.c-sharpcorner.com/article/what-is-a-macro-how-to-record-and-write-one-in-excel?utm_source=github&utm_medium=profile_readme&utm_campaign=github_profile&utm_content=writing)
-- [The Work Breakdown Structure (WBS), Built Step by Step](https://www.c-sharpcorner.com/article/the-work-breakdown-structure-wbs-built-step-by-step?utm_source=github&utm_medium=profile_readme&utm_campaign=github_profile&utm_content=writing)
 <!-- CSC-ARTICLES:END -->
 
 ## 🧭 Career
