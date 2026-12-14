@@ -69,11 +69,11 @@ From nearly four years as a DevOps Engineer at MCN Solutions:
 I write and share what I learn on [C# Corner](https://www.c-sharpcorner.com/members/deepak-tewatia?utm_source=github&utm_medium=profile_readme&utm_campaign=github_profile&utm_content=writing). The latest, updated daily:
 
 <!-- CSC-ARTICLES:START -->
+- [How to Fix a 404 Not Found Error, From Typos to SPA Routing](https://www.c-sharpcorner.com/article/how-to-fix-a-404-not-found-error-from-typos-to-spa-routing?utm_source=github&utm_medium=profile_readme&utm_campaign=github_profile&utm_content=writing)
 - [What an NPU Does and Why Copilot+ PCs Need 40 TOPS](https://www.c-sharpcorner.com/article/what-an-npu-does-and-why-copilot-pcs-need-40-tops?utm_source=github&utm_medium=profile_readme&utm_campaign=github_profile&utm_content=writing)
 - [Landing Page Design: What Makes Visitors Convert](https://www.c-sharpcorner.com/article/landing-page-design-what-makes-visitors-convert?utm_source=github&utm_medium=profile_readme&utm_campaign=github_profile&utm_content=writing)
 - [Inside RLHF, the Training Method Behind Chat Assistants](https://www.c-sharpcorner.com/article/inside-rlhf-the-training-method-behind-chat-assistants?utm_source=github&utm_medium=profile_readme&utm_campaign=github_profile&utm_content=writing)
 - [Design Thinking: A Practical Guide for Software Teams](https://www.c-sharpcorner.com/article/design-thinking-a-practical-guide-for-software-teams?utm_source=github&utm_medium=profile_readme&utm_campaign=github_profile&utm_content=writing)
-- [Microsoft 365 Business Standard: What You Get for $14 a Month](https://www.c-sharpcorner.com/article/microsoft-365-business-standard-what-you-get-for-14-a-month?utm_source=github&utm_medium=profile_readme&utm_campaign=github_profile&utm_content=writing)
 <!-- CSC-ARTICLES:END -->
 
 ## 🧭 Career
