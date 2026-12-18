@@ -69,11 +69,11 @@ From nearly four years as a DevOps Engineer at MCN Solutions:
 I write and share what I learn on [C# Corner](https://www.c-sharpcorner.com/members/deepak-tewatia?utm_source=github&utm_medium=profile_readme&utm_campaign=github_profile&utm_content=writing). The latest, updated daily:
 
 <!-- CSC-ARTICLES:START -->
+- [What Does a Data Engineer Do, and How Do You Become One?](https://www.c-sharpcorner.com/article/what-does-a-data-engineer-do-and-how-do-you-become-one?utm_source=github&utm_medium=profile_readme&utm_campaign=github_profile&utm_content=writing)
 - [Mobile Device Management (MDM): From Enrollment to Intune](https://www.c-sharpcorner.com/article/mobile-device-management-mdm-from-enrollment-to-intune?utm_source=github&utm_medium=profile_readme&utm_campaign=github_profile&utm_content=writing)
 - [UI vs UX Design and the Path to Becoming a UI/UX Designer](https://www.c-sharpcorner.com/article/ui-vs-ux-design-and-the-path-to-becoming-a-ui-ux-designer?utm_source=github&utm_medium=profile_readme&utm_campaign=github_profile&utm_content=writing)
 - [How to Use the Dahua Config Tool to Set Up IP Cameras](https://www.c-sharpcorner.com/article/how-to-use-the-dahua-config-tool-to-set-up-ip-cameras?utm_source=github&utm_medium=profile_readme&utm_campaign=github_profile&utm_content=writing)
 - [How to Fix a 404 Not Found Error, From Typos to SPA Routing](https://www.c-sharpcorner.com/article/how-to-fix-a-404-not-found-error-from-typos-to-spa-routing?utm_source=github&utm_medium=profile_readme&utm_campaign=github_profile&utm_content=writing)
-- [What an NPU Does and Why Copilot+ PCs Need 40 TOPS](https://www.c-sharpcorner.com/article/what-an-npu-does-and-why-copilot-pcs-need-40-tops?utm_source=github&utm_medium=profile_readme&utm_campaign=github_profile&utm_content=writing)
 <!-- CSC-ARTICLES:END -->
 
 ## 🧭 Career
