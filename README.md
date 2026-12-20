@@ -69,11 +69,11 @@ From nearly four years as a DevOps Engineer at MCN Solutions:
 I write and share what I learn on [C# Corner](https://www.c-sharpcorner.com/members/deepak-tewatia?utm_source=github&utm_medium=profile_readme&utm_campaign=github_profile&utm_content=writing). The latest, updated daily:
 
 <!-- CSC-ARTICLES:START -->
+- [Website Design in 2026: A Practical Guide From Plan to Launch](https://www.c-sharpcorner.com/article/website-design-in-2026-a-practical-guide-from-plan-to-launch?utm_source=github&utm_medium=profile_readme&utm_campaign=github_profile&utm_content=writing)
 - [Edge Computing in Practice: Deciding What Runs Where](https://www.c-sharpcorner.com/article/edge-computing-in-practice-deciding-what-runs-where?utm_source=github&utm_medium=profile_readme&utm_campaign=github_profile&utm_content=writing)
 - [What Does a Data Engineer Do, and How Do You Become One?](https://www.c-sharpcorner.com/article/what-does-a-data-engineer-do-and-how-do-you-become-one?utm_source=github&utm_medium=profile_readme&utm_campaign=github_profile&utm_content=writing)
 - [Mobile Device Management (MDM): From Enrollment to Intune](https://www.c-sharpcorner.com/article/mobile-device-management-mdm-from-enrollment-to-intune?utm_source=github&utm_medium=profile_readme&utm_campaign=github_profile&utm_content=writing)
 - [UI vs UX Design and the Path to Becoming a UI/UX Designer](https://www.c-sharpcorner.com/article/ui-vs-ux-design-and-the-path-to-becoming-a-ui-ux-designer?utm_source=github&utm_medium=profile_readme&utm_campaign=github_profile&utm_content=writing)
-- [How to Use the Dahua Config Tool to Set Up IP Cameras](https://www.c-sharpcorner.com/article/how-to-use-the-dahua-config-tool-to-set-up-ip-cameras?utm_source=github&utm_medium=profile_readme&utm_campaign=github_profile&utm_content=writing)
 <!-- CSC-ARTICLES:END -->
 
 ## 🧭 Career
