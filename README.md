@@ -69,11 +69,11 @@ From nearly four years as a DevOps Engineer at MCN Solutions:
 I write and share what I learn on [C# Corner](https://www.c-sharpcorner.com/members/deepak-tewatia?utm_source=github&utm_medium=profile_readme&utm_campaign=github_profile&utm_content=writing). The latest, updated daily:
 
 <!-- CSC-ARTICLES:START -->
+- [What is an HR System, and Which Kind Do You Need?](https://www.c-sharpcorner.com/article/what-is-an-hr-system-and-which-kind-do-you-need?utm_source=github&utm_medium=profile_readme&utm_campaign=github_profile&utm_content=writing)
 - [What Is DSPM (Data Security Posture Management)?](https://www.c-sharpcorner.com/article/what-is-dspm-data-security-posture-management?utm_source=github&utm_medium=profile_readme&utm_campaign=github_profile&utm_content=writing)
 - [Companies Developing Proprietary AI, and Whether You Should Too](https://www.c-sharpcorner.com/article/companies-developing-proprietary-ai-and-whether-you-should-too?utm_source=github&utm_medium=profile_readme&utm_campaign=github_profile&utm_content=writing)
 - [A Practical Introduction to Loop Engineering for AI Agents](https://www.c-sharpcorner.com/article/a-practical-introduction-to-loop-engineering-for-ai-agents?utm_source=github&utm_medium=profile_readme&utm_campaign=github_profile&utm_content=writing)
 - [VPS Server Hosting: A Practical Guide for Developers](https://www.c-sharpcorner.com/article/vps-server-hosting-a-practical-guide-for-developers?utm_source=github&utm_medium=profile_readme&utm_campaign=github_profile&utm_content=writing)
-- [MTTR Can Mean Four Things: Pick One Before You Measure](https://www.c-sharpcorner.com/article/mttr-can-mean-four-things-pick-one-before-you-measure?utm_source=github&utm_medium=profile_readme&utm_campaign=github_profile&utm_content=writing)
 <!-- CSC-ARTICLES:END -->
 
 ## 🧭 Career
