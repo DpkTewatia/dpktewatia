@@ -69,11 +69,11 @@ From nearly four years as a DevOps Engineer at MCN Solutions:
 I write and share what I learn on [C# Corner](https://www.c-sharpcorner.com/members/deepak-tewatia?utm_source=github&utm_medium=profile_readme&utm_campaign=github_profile&utm_content=writing). The latest, updated daily:
 
 <!-- CSC-ARTICLES:START -->
+- [When Should You Use Low-Code Instead of Writing Code?](https://www.c-sharpcorner.com/article/when-should-you-use-low-code-instead-of-writing-code?utm_source=github&utm_medium=profile_readme&utm_campaign=github_profile&utm_content=writing)
 - [What Shift Left Really Means for Testing and Security](https://www.c-sharpcorner.com/article/what-shift-left-really-means-for-testing-and-security?utm_source=github&utm_medium=profile_readme&utm_campaign=github_profile&utm_content=writing)
 - [Planning a Lift and Shift Migration to the Cloud](https://www.c-sharpcorner.com/article/planning-a-lift-and-shift-migration-to-the-cloud?utm_source=github&utm_medium=profile_readme&utm_campaign=github_profile&utm_content=writing)
 - [How to Run an AI Red Teaming Exercise on Your LLM App](https://www.c-sharpcorner.com/article/how-to-run-an-ai-red-teaming-exercise-on-your-llm-app?utm_source=github&utm_medium=profile_readme&utm_campaign=github_profile&utm_content=writing)
 - [Windows Server 2022: Is It Still the Right Server to Deploy?](https://www.c-sharpcorner.com/article/windows-server-2022-is-it-still-the-right-server-to-deploy?utm_source=github&utm_medium=profile_readme&utm_campaign=github_profile&utm_content=writing)
-- [npm Supply-Chain Attacks and How to Defend Your Dependencies](https://www.c-sharpcorner.com/article/npm-supply-chain-attacks-and-how-to-defend-your-dependencies?utm_source=github&utm_medium=profile_readme&utm_campaign=github_profile&utm_content=writing)
 <!-- CSC-ARTICLES:END -->
 
 ## 🧭 Career
